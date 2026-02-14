@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="maxim/maxim.csproj" />
+  <Project Path="maxim.Tests/maxim.Tests.csproj" />
+</Solution>
